@@ -4,7 +4,7 @@ numpy==2.4.4
 scipy==1.17.1
 numba==0.67.0
 pyloudnorm==0.2.0
-Pillow==12.2.0
+Pillow==13.0.0
 opencv-python==4.13.0.92
 matplotlib==3.10.9
 # Transitive dependencies resolved in an empty Python 3.12 environment.
